@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "text": "Usama Kariaana Store\nDate: 2026-12-10\nMilk 3.50\nBread 2.00\nEggs 4.50\nSubtotal 10.00\nTax 0.80\nTotal 10.80"
+    },
+    {
+        "id": 2,
+        "text": "CITY MART\nMilk $3.50\nBread $2.00\nEggs $4.50\nSubtotal: $10.00\nTax: $0.80\nThank you for shopping!"
+    },
+    {
+        "id": 3,
+        "text": "QUICK SHOP\nBranch #04 — Lahore\nDate: 2026-14-45\nReceipt No: QS-9081\nCooking Oil Rs. 850\nSugar Rs. 180\nRice Rs. 620\nSubtotal: Rs. 1,650\nDiscount: Rs. 100\nTax: Rs. 75\nTOTAL PAID: Rs. 1,625\nCustomer Copy\nThank you for shopping!"
+    },
+    {
+        "id": 4,
+        "text": "TECH WORLD\nElectronics & Accessories\nInvoice: TW-2026-441\nDate: 10 Dec 2026\nUSB-C Hub €29.99\nWireless Mouse €18.50\nLaptop Stand €35.00\nItems Total €83.49\nVAT €15.86\nAmount Due €99.35\nPayment: Card\nStatus: PAID\nCustomer Support: support@techworld.example\nThank you for your purchase!"
+    },
+    {
+        "id": 5,
+        "text": "FRESH BASKET\nDate: 04/05/2026\nApples Rs. 300\nMilk Rs. 250\nBread Rs. 150\nSubtotal Rs. 700\nDiscount Rs. 50\nTOTAL Rs. 650\nHave a nice day!"
+    },
+    {
+        "id": 6,
+        "text": "INVOICE #8821\nDate: 2026-11-20\nChicken Sandwich Rs. 450\nFrench Fries Rs. 200\nCold Drink Rs. 100\nTOTAL PAID Rs. 750\nPayment successful.\nThank you!"
+    },
+    {
+        "id": 7,
+        "text": "GADGET HOUSE\nDate: November 25, 2026\nPhone Charger Rs. 1200\nWireless Earbuds Rs. 3500\nSubtotal Rs. 4700\nTax Rs. 235\nGrand Total Rs. 4935\nReturn within 7 days."
+    },
+    {
+        "id": 8,
+        "text": "HOME PLUS\nDate: 2026-11-28\nKitchen Towels $8\nStorage Box $15\nCleaning Brush $7\nSubtotal $30\nCoupon Discount $5\nAmount Paid $25\nThank you for shopping!"
+    },
+    {
+        "id": 9,
+        "text": "CITY PHARMACY\nDate: 31/02/2026\nSoap Rs. 180\nToothpaste Rs. 320\nTOTAL Rs. 500\nCash payment\nVisit again!"
+    },
+    {
+        "id": 10,
+        "text": "STYLE POINT\nDate: 2026-12-01\nCotton Shirt £25.00\nJeans £40.00\nSubtotal £65.00\nVAT £13.00\nTOTAL PAID £78.00\nCard Payment Approved\nThank you for visiting STYLE POINT!"
+    }
+]

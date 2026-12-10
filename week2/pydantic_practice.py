@@ -7,24 +7,22 @@ from rich.traceback import install
 
 install()
 
+
 class Receipt(BaseModel):
-    name : str
-    date : date
-    amount : Decimal = Field(gt=0)
+    name: str
+    date: date
+    amount: Decimal = Field(gt=0)
     category: list[str]
 
 
 receipt = Receipt(
-    name="hasona",
-    date=date.today(),
-    amount=Decimal("23.3"),
-    category=["Groceries"]
+    name="hasona", date=date.today(), amount=Decimal("23.3"), category=["Groceries"]
 )
 
 print(receipt)
 print("-------------------------------------------")
 print(type(receipt))
-print("------------------------------------------------------------------------------------")
+print("-------------------------------------------")
 print(receipt.model_dump())
 print("-------------------------------------------")
 print("-------------------------------------------")

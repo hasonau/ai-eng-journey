@@ -1,0 +1,94 @@
+[
+    {
+        "id": 1,
+        "name": "Usama Kariaana Store",
+        "date": "2026-12-10",
+        "amount": 10.80,
+        "category": [
+            "groceries"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "CITY MART",
+        "date": null,
+        "amount": null,
+        "category": [
+            "groceries"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "QUICK SHOP",
+        "date": null,
+        "amount": 1625,
+        "category": [
+            "groceries"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "TECH WORLD",
+        "date": "2026-12-10",
+        "amount": 99.35,
+        "category": [
+            "electronics",
+            "accessories"
+        ]
+    },
+    {
+        "id": 5,
+        "name": "FRESH BASKET",
+        "date": null,
+        "amount": 650,
+        "category": [
+            "groceries"
+        ]
+    },
+    {
+        "id": 6,
+        "name": null,
+        "date": "2026-11-20",
+        "amount": 750,
+        "category": [
+            "food"
+        ]
+    },
+    {
+        "id": 7,
+        "name": "GADGET HOUSE",
+        "date": "2026-11-25",
+        "amount": 4935,
+        "category": [
+            "electronics",
+            "accessories"
+        ]
+    },
+    {
+        "id": 8,
+        "name": "HOME PLUS",
+        "date": "2026-11-28",
+        "amount": 25,
+        "category": [
+            "household"
+        ]
+    },
+    {
+        "id": 9,
+        "name": "CITY PHARMACY",
+        "date": null,
+        "amount": 500,
+        "category": [
+            "personal care"
+        ]
+    },
+    {
+        "id": 10,
+        "name": "STYLE POINT",
+        "date": "2026-12-01",
+        "amount": 78,
+        "category": [
+            "clothing"
+        ]
+    }
+]
